@@ -1,0 +1,1041 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Proposta Comercial Exclusiva — Loc Gazebo | Presença Digital & Alta Conversão</title>
+  
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Configuração personalizada Tailwind -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            navy: '#0F172A',
+            royal: '#2563EB',
+            emerald: '#10B981',
+            amber: '#F59E0B',
+            lightbg: '#F8FAFC',
+          },
+          boxShadow: {
+            'glow-amber': '0 0 40px -8px rgba(245, 158, 11, 0.45)',
+            'glow-emerald': '0 10px 30px -5px rgba(16, 185, 129, 0.45)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #F8FAFC;
+      color: #0F172A;
+      overflow-x: hidden;
+    }
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    /* Padrão sutil de grade para fundo hero e oferta */
+    .bg-grid-pattern {
+      background-image: radial-gradient(rgba(37, 99, 235, 0.16) 1px, transparent 1px);
+      background-size: 26px 26px;
+    }
+
+    /* Customização do input range da calculadora */
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      background: transparent;
+      cursor: pointer;
+    }
+    input[type="range"]::-webkit-slider-runnable-track {
+      height: 8px;
+      border-radius: 999px;
+      background: #E2E8F0;
+    }
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      margin-top: -6px;
+      background-color: #2563EB;
+      height: 20px;
+      width: 20px;
+      border-radius: 50%;
+      border: 3px solid #FFFFFF;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.25);
+      transition: transform 0.15s ease;
+    }
+    input[type="range"]::-webkit-slider-thumb:hover {
+      transform: scale(1.15);
+    }
+
+    /* Animação suave de entrada */
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: all 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-blue-600 selection:text-white">
+
+  <!-- ===================================================================== -->
+  <!-- 1. CABEÇALHO EXCLUSIVO DA PROPOSTA (STICKY)                            -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-50 shadow-md">
+    <!-- Faixa Superior de Urgência Black -->
+    <div class="bg-[#0F172A] border-b border-amber-500/30 text-white py-2 px-4">
+      <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-center gap-2 text-center text-xs sm:text-sm font-medium">
+        <div class="flex items-center gap-2">
+          <span class="inline-flex h-2.5 w-2.5 rounded-full bg-amber-400 animate-ping"></span>
+          <span class="text-amber-400 font-bold tracking-wide uppercase">PROPOSTA COMERCIAL EXCLUSIVA • VÁLIDA POR TEMPO LIMITADO (CONDIÇÃO BLACK)</span>
+        </div>
+        <div class="flex items-center gap-1.5 bg-white/10 px-2.5 py-0.5 rounded-full text-xs font-semibold text-amber-200">
+          <span>Expira em:</span>
+          <span id="countdown-timer" class="font-mono font-bold text-white">14:59:42</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Barra Principal de Navegação -->
+    <div class="bg-white/95 backdrop-blur-md border-b border-slate-200/80 px-4 py-3.5">
+      <div class="max-w-7xl mx-auto flex items-center justify-between gap-4">
+        <!-- Título / Logo da Proposta -->
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-[#0F172A] flex items-center justify-center text-amber-400 shadow-sm shrink-0 border border-blue-500/30">
+            <!-- Ícone Gazebo / Tenda SVG -->
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 10l9-7 9 7M4 10v10M20 10v10M2 10h20M8 10l4-7 4 7" />
+            </svg>
+          </div>
+          <div>
+            <span class="block text-[11px] font-bold uppercase tracking-wider text-blue-600">Diagnóstico & Plano Estratégico</span>
+            <h1 class="font-display font-bold text-slate-900 text-sm sm:text-base md:text-lg leading-tight">
+              Proposta de Presença Digital &amp; Alta Conversão — <span class="text-blue-600">Loc Gazebo</span>
+            </h1>
+          </div>
+        </div>
+
+        <!-- Botão Rápido no Canto Direito -->
+        <a href="#investimento"
+           class="inline-flex items-center gap-2 bg-[#10B981] hover:bg-emerald-600 active:scale-95 text-white font-display font-bold text-xs sm:text-sm px-4 sm:px-5 py-2.5 sm:py-3 rounded-xl shadow-sm transition-all shrink-0">
+          <span>Aprovar Proposta Agora</span>
+          <svg class="w-4 h-4 hidden sm:inline" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- 2. HERO SECTION (DIAGNÓSTICO & OPORTUNIDADE)                          -->
+  <!-- ===================================================================== -->
+  <section class="relative bg-[#0F172A] text-white overflow-hidden pt-12 pb-16 sm:pt-16 sm:pb-24">
+    <!-- Efeitos de luz de fundo -->
+    <div class="absolute inset-0 bg-grid-pattern opacity-60 pointer-events-none"></div>
+    <div class="absolute -top-24 -left-24 w-96 h-96 bg-blue-600/20 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute bottom-0 right-0 w-96 h-96 bg-emerald-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        
+        <!-- Coluna Esquerda: Copy Estratégica -->
+        <div class="lg:col-span-7 space-y-6">
+          <!-- Badge de Autoridade Google 5.0 -->
+          <div class="inline-flex items-center gap-2.5 bg-amber-500/15 border border-amber-400/40 text-amber-300 px-4 py-2 rounded-2xl text-xs sm:text-sm font-semibold shadow-sm">
+            <span class="text-base">⭐</span>
+            <span>Vocês já têm <strong>Nota 5.0 no Google (43 avaliações)</strong>. Agora falta transformar buscas em contratos.</span>
+          </div>
+
+          <!-- Headline (H1) -->
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-[42px] leading-[1.15] tracking-tight text-white">
+            Como a <span class="text-blue-400">Loc Gazebo</span> pode dominar as buscas no Google em São Leopoldo e <span class="text-emerald-400">multiplicar seus pedidos de orçamento</span> todos os fins de semana.
+          </h2>
+
+          <!-- Subheadline -->
+          <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl">
+            Preparamos uma estrutura web completa, rápida e focada em conversão no WhatsApp — pronta em <strong class="text-white">até 10 dias</strong> e com <strong class="text-amber-400">condição especial de Black</strong>.
+          </p>
+
+          <!-- Botões CTA -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-2">
+            <a href="#investimento"
+               class="inline-flex items-center justify-center gap-2.5 bg-[#10B981] hover:bg-emerald-500 text-white font-display font-bold text-base px-7 py-4 rounded-xl shadow-glow-emerald transition-all hover:-translate-y-0.5">
+              <span>Ver Condição Especial de Black</span>
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+              </svg>
+            </a>
+
+            <a href="#comparativo"
+               class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/15 border border-white/20 text-white font-semibold text-sm sm:text-base px-6 py-4 rounded-xl transition-all">
+              <span>Entender o Que Você Está Perdendo Hoje</span>
+            </a>
+          </div>
+
+          <!-- Micro-indicadores de confiança -->
+          <div class="grid grid-cols-3 gap-4 pt-4 border-t border-slate-800 max-w-lg">
+            <div>
+              <p class="font-display font-extrabold text-xl sm:text-2xl text-amber-400">5.0 ★</p>
+              <p class="text-xs text-slate-400">43 Avaliações Reais</p>
+            </div>
+            <div>
+              <p class="font-display font-extrabold text-xl sm:text-2xl text-blue-400">10 Dias</p>
+              <p class="text-xs text-slate-400">Entrega Garantida</p>
+            </div>
+            <div>
+              <p class="font-display font-extrabold text-xl sm:text-2xl text-emerald-400">Risco Zero</p>
+              <p class="text-xs text-slate-400">50% só 30d após entrega</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coluna Direita: Simulador Visual da Busca no Google (Vale do Sinos) -->
+        <div class="lg:col-span-5">
+          <div class="bg-white text-slate-900 rounded-2xl p-5 sm:p-6 shadow-2xl border border-slate-200/80 relative">
+            <!-- Tag flutuante superior -->
+            <div class="absolute -top-3.5 right-5 bg-blue-600 text-white text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow">
+              Cenário Real de Busca Local
+            </div>
+
+            <!-- Barra de pesquisa simulada do Google -->
+            <div class="flex items-center gap-3 bg-slate-100 border border-slate-200 rounded-full px-4 py-2.5 mb-5">
+              <svg class="w-4 h-4 text-blue-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z" />
+              </svg>
+              <span class="text-xs sm:text-sm font-medium text-slate-700 truncate">aluguel de gazebo em São Leopoldo</span>
+              <span class="ml-auto text-[10px] font-bold text-slate-400 uppercase">Google</span>
+            </div>
+
+            <!-- Resultado Destacado Loc Gazebo -->
+            <div class="rounded-xl border-2 border-emerald-500/40 bg-emerald-50/40 p-4 mb-4">
+              <div class="flex items-center justify-between gap-2 mb-1.5">
+                <div class="flex items-center gap-2">
+                  <div class="w-7 h-7 rounded-lg bg-[#0F172A] text-amber-400 flex items-center justify-center font-bold text-xs">LG</div>
+                  <div>
+                    <p class="text-xs font-bold text-slate-900 leading-none">Loc Gazebo — São Leopoldo &amp; Vale do Sinos</p>
+                    <p class="text-[11px] text-emerald-700 font-medium">locgazebo.com.br • Site Oficial</p>
+                  </div>
+                </div>
+                <span class="bg-emerald-600 text-white text-[10px] font-bold px-2 py-0.5 rounded-md">1º Lugar</span>
+              </div>
+
+              <h3 class="text-blue-700 font-display font-bold text-base leading-snug mb-1">
+                Locação de Gazebos 3x3m, 3x6m e Tendas | Orçamento Rápido
+              </h3>
+              <p class="text-xs text-slate-600 leading-relaxed mb-3">
+                Coberturas reforçadas com montagem rápida para festas, eventos corporativos e feiras em São Leopoldo, Novo Hamburgo e região.
+              </p>
+
+              <!-- Estrelas Google -->
+              <div class="flex flex-wrap items-center justify-between gap-2 pt-2.5 border-t border-emerald-200/70">
+                <div class="flex items-center gap-1.5">
+                  <span class="font-bold text-xs text-slate-900">5,0</span>
+                  <div class="flex text-amber-400 text-xs">★★★★★</div>
+                  <span class="text-xs text-slate-500">(43 avaliações no Google)</span>
+                </div>
+                <span class="text-[11px] font-bold text-emerald-700 flex items-center gap-1">
+                  <span class="w-2 h-2 rounded-full bg-emerald-500"></span> Fecha no WhatsApp
+                </span>
+              </div>
+            </div>
+
+            <!-- Resultado Concorrente Genérico -->
+            <div class="rounded-xl border border-slate-200 bg-slate-50 p-3.5 opacity-65">
+              <p class="text-[11px] text-slate-400 mb-0.5">concorrente-tendas-rs.com.br</p>
+              <p class="text-xs font-semibold text-slate-600">Aluguel de Tendas e Estruturas...</p>
+              <p class="text-[11px] text-slate-500 mt-0.5">Sem avaliações em destaque • Hoje fica com o cliente porque tem site.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 3. BLOCO COMPARATIVO: O QUE VOCÊ PERDE VS. O QUE VOCÊ GANHA           -->
+  <!-- ===================================================================== -->
+  <section id="comparativo" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+    <div class="text-center max-w-3xl mx-auto mb-12 sm:mb-16 reveal">
+      <span class="inline-block bg-blue-100 text-blue-700 font-bold text-xs uppercase tracking-wider px-3.5 py-1.5 rounded-full mb-3">
+        Diagnóstico Comercial • Vale do Sinos
+      </span>
+      <h2 class="font-display font-extrabold text-2xl sm:text-3xl lg:text-4xl text-slate-900 mb-4">
+        O custo invisível de depender apenas de Instagram e indicações
+      </h2>
+      <p class="text-slate-600 text-base sm:text-lg">
+        Veja lado a lado o que acontece hoje quando um cliente precisa alugar um gazebo na região versus como a <strong>Loc Gazebo</strong> passa a operar com a nova Landing Page.
+      </p>
+    </div>
+
+    <!-- 2 Colunas Contrastantes -->
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8 items-stretch reveal">
+      
+      <!-- COLUNA 1: O QUE A LOC GAZEBO PERDE HOJE (Vermelho / Alerta) -->
+      <div class="bg-white rounded-3xl border-2 border-red-200/90 shadow-sm overflow-hidden flex flex-col">
+        <div class="bg-red-50 border-b border-red-200/80 px-6 py-5 flex items-center gap-3.5">
+          <div class="w-11 h-11 rounded-2xl bg-red-100 text-red-600 flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z" />
+            </svg>
+          </div>
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-red-600">Cenário Atual • Prejuízo Silencioso</span>
+            <h3 class="font-display font-bold text-lg sm:text-xl text-slate-900">
+              O que a Loc Gazebo PERDE hoje sem um site profissional:
+            </h3>
+          </div>
+        </div>
+
+        <div class="p-6 sm:p-8 space-y-5 flex-1">
+          <!-- Item 1 -->
+          <div class="flex items-start gap-3.5">
+            <span class="w-6 h-6 rounded-full bg-red-100 text-red-600 flex items-center justify-center font-bold text-sm shrink-0 mt-0.5">✕</span>
+            <div>
+              <h4 class="font-display font-bold text-slate-900 text-base">Clientes perdidos no Google</h4>
+              <p class="text-sm text-slate-600 leading-relaxed mt-1">
+                Quem pesquisa <em>"aluguel de gazebo em São Leopoldo"</em> ou <em>"locação de tendas Vale do Sinos"</em> hoje fecha com o concorrente que tem site na primeira página.
+              </p>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="flex items-start gap-3.5">
+            <span class="w-6 h-6 rounded-full bg-red-100 text-red-600 flex items-center justify-center font-bold text-sm shrink-0 mt-0.5">✕</span>
+            <div>
+              <h4 class="font-display font-bold text-slate-900 text-base">Perda de credibilidade em eventos maiores</h4>
+              <p class="text-sm text-slate-600 leading-relaxed mt-1">
+                Empresas, organizadores de feiras e casamentos desconfiam de fornecedores que não possuem um site oficial com catálogo claro.
+              </p>
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="flex items-start gap-3.5">
+            <span class="w-6 h-6 rounded-full bg-red-100 text-red-600 flex items-center justify-center font-bold text-sm shrink-0 mt-0.5">✕</span>
+            <div>
+              <h4 class="font-display font-bold text-slate-900 text-base">Atendimento repetitivo e lento no WhatsApp</h4>
+              <p class="text-sm text-slate-600 leading-relaxed mt-1">
+                Você perde tempo explicando tamanhos (3x3m, 3x6m), fotos e dúvidas básicas para curiosos antes mesmo de saber a data do evento.
+              </p>
+            </div>
+          </div>
+
+          <!-- Item 4 -->
+          <div class="flex items-start gap-3.5">
+            <span class="w-6 h-6 rounded-full bg-red-100 text-red-600 flex items-center justify-center font-bold text-sm shrink-0 mt-0.5">✕</span>
+            <div>
+              <h4 class="font-display font-bold text-slate-900 text-base">Dependência exclusiva do Instagram/Indicação</h4>
+              <p class="text-sm text-slate-600 leading-relaxed mt-1">
+                No Instagram o alcance é limitado e postagens antigas somem; você não tem uma vitrine fixa trabalhando 24h por dia.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- COLUNA 2: O QUE A LOC GAZEBO GANHA (Verde / Sucesso) -->
+      <div class="bg-white rounded-3xl border-2 border-emerald-400 shadow-lg shadow-emerald-900/5 overflow-hidden flex flex-col relative">
+        <div class="bg-emerald-50 border-b border-emerald-200 px-6 py-5 flex items-center gap-3.5">
+          <div class="w-11 h-11 rounded-2xl bg-emerald-500 text-white flex items-center justify-center shrink-0 shadow-sm">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+            </svg>
+          </div>
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">Novo Cenário • Máquina de Orçamentos</span>
+            <h3 class="font-display font-bold text-lg sm:text-xl text-slate-900">
+              O que a Loc Gazebo GANHA com a nova Landing Page:
+            </h3>
+          </div>
+        </div>
+
+        <div class="p-6 sm:p-8 space-y-5 flex-1">
+          <!-- Item 1 -->
+          <div class="flex items-start gap-3.5">
+            <span class="w-6 h-6 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center font-bold text-sm shrink-0 mt-0.5">✓</span>
+            <div>
+              <h4 class="font-display font-bold text-slate-900 text-base">Captação ativa no Google 24/7</h4>
+              <p class="text-sm text-slate-600 leading-relaxed mt-1">
+                Estrutura otimizada (SEO Local) para atrair clientes prontos para alugar em <strong>São Leopoldo, Novo Hamburgo, Sapucaia, Esteio e região</strong>.
+              </p>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="flex items-start gap-3.5">
+            <span class="w-6 h-6 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center font-bold text-sm shrink-0 mt-0.5">✓</span>
+            <div>
+              <h4 class="font-display font-bold text-slate-900 text-base">Autoridade máxima (Nota 5.0 em destaque)</h4>
+              <p class="text-sm text-slate-600 leading-relaxed mt-1">
+                Suas <strong>43 avaliações 5 estrelas do Google</strong> viram argumento imediato de venda logo na primeira dobra da página.
+              </p>
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="flex items-start gap-3.5">
+            <span class="w-6 h-6 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center font-bold text-sm shrink-0 mt-0.5">✓</span>
+            <div>
+              <h4 class="font-display font-bold text-slate-900 text-base">Orçamentos qualificados direto no WhatsApp</h4>
+              <p class="text-sm text-slate-600 leading-relaxed mt-1">
+                O cliente já escolhe o modelo (<strong>3x3m, 3x6m ou Fechamento Lateral</strong>) e clica no botão com a mensagem pronta para você só fechar.
+              </p>
+            </div>
+          </div>
+
+          <!-- Item 4 -->
+          <div class="flex items-start gap-3.5">
+            <span class="w-6 h-6 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center font-bold text-sm shrink-0 mt-0.5">✓</span>
+            <div>
+              <h4 class="font-display font-bold text-slate-900 text-base">Diferenciação imediata da concorrência</h4>
+              <p class="text-sm text-slate-600 leading-relaxed mt-1">
+                Visual profissional, limpo e moderno que justifica o valor do seu serviço e transmite segurança total na entrega e montagem.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- CALCULADORA INTERATIVA DE ROI (RETORNO SOBRE INVESTIMENTO) -->
+    <div class="mt-12 bg-white rounded-3xl border border-slate-200 shadow-md p-6 sm:p-8 lg:p-10 reveal">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-7 space-y-6">
+          <div>
+            <span class="inline-flex items-center gap-1.5 bg-emerald-100 text-emerald-800 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-2">
+              Simulador de Retorno Financeiro (ROI)
+            </span>
+            <h3 class="font-display font-extrabold text-xl sm:text-2xl text-slate-900">
+              Veja quanto a Loc Gazebo recupera com apenas algumas locações vindas do Google:
+            </h3>
+          </div>
+
+          <!-- Slider 1: Locações extras por mês -->
+          <div class="space-y-2">
+            <div class="flex justify-between items-center text-sm font-semibold">
+              <label for="slider-locacoes" class="text-slate-700">Novos eventos fechados pelo site por mês:</label>
+              <span id="val-locacoes" class="bg-blue-600 text-white font-display font-bold px-3 py-1 rounded-lg text-sm">4 eventos/mês</span>
+            </div>
+            <input id="slider-locacoes" type="range" min="1" max="15" value="4" class="w-full" />
+            <div class="flex justify-between text-[11px] text-slate-400">
+              <span>1 evento (conservador)</span>
+              <span>8 eventos</span>
+              <span>15 eventos (alta temporada)</span>
+            </div>
+          </div>
+
+          <!-- Slider 2: Ticket médio por locação -->
+          <div class="space-y-2">
+            <div class="flex justify-between items-center text-sm font-semibold">
+              <label for="slider-ticket" class="text-slate-700">Valor médio por locação (gazebo + frete/acessórios):</label>
+              <span id="val-ticket" class="bg-slate-900 text-white font-display font-bold px-3 py-1 rounded-lg text-sm">R$ 250</span>
+            </div>
+            <input id="slider-ticket" type="range" min="150" max="800" step="25" value="250" class="w-full" />
+            <div class="flex justify-between text-[11px] text-slate-400">
+              <span>R$ 150</span>
+              <span>R$ 450</span>
+              <span>R$ 800</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Resultado Dinâmico -->
+        <div class="lg:col-span-5 bg-[#0F172A] text-white rounded-2xl p-6 sm:p-7 border border-blue-500/30">
+          <p class="text-xs font-bold uppercase tracking-wider text-blue-400 mb-1">Faturamento Extra Estimado</p>
+          <div class="flex items-baseline gap-2 mb-4">
+            <span id="roi-mensal" class="font-display font-extrabold text-3xl sm:text-4xl text-emerald-400">R$ 1.000</span>
+            <span class="text-sm text-slate-400">/ mês</span>
+          </div>
+
+          <div class="space-y-2.5 text-sm border-t border-slate-800 pt-4">
+            <div class="flex justify-between">
+              <span class="text-slate-400">Projeção em 12 meses:</span>
+              <span id="roi-anual" class="font-display font-bold text-white">R$ 12.000 / ano</span>
+            </div>
+            <div class="flex justify-between">
+              <span class="text-slate-400">Investimento único (Oferta Black):</span>
+              <span class="font-display font-bold text-amber-400">R$ 490,00</span>
+            </div>
+          </div>
+
+          <div class="mt-5 bg-emerald-500/15 border border-emerald-500/30 rounded-xl p-3 text-xs text-emerald-200 leading-relaxed">
+            💡 <strong>Conclusão:</strong> Com apenas <strong>2 locações</strong> fechadas pelo site, o investimento de R$ 490 já está 100% pago. Todo o resto é lucro líquido para a Loc Gazebo.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 4. O QUE ESTÁ INCLUSO NO PROJETO (ESCOPO COMPLETO + PREVIEW MOBILE)   -->
+  <!-- ===================================================================== -->
+  <section class="py-16 sm:py-24 bg-white border-y border-slate-200/80 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center max-w-3xl mx-auto mb-14 reveal">
+        <span class="inline-block bg-blue-100 text-blue-700 font-bold text-xs uppercase tracking-wider px-3.5 py-1.5 rounded-full mb-3">
+          Escopo Completo Chave na Mão
+        </span>
+        <h2 class="font-display font-extrabold text-2xl sm:text-3xl lg:text-4xl text-slate-900 mb-4">
+          O Que Está Incluso no Projeto da Loc Gazebo
+        </h2>
+        <p class="text-slate-600 text-base sm:text-lg">
+          Cada detalhe foi planejado para transformar visitantes do Vale do Sinos em pedidos reais de orçamento no seu WhatsApp.
+        </p>
+      </div>
+
+      <!-- Grid dos 5 Cards do Escopo -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-16 reveal">
+        
+        <!-- Card 1 -->
+        <div class="bg-[#F8FAFC] rounded-2xl p-6 border border-slate-200 hover:border-blue-400 transition-all hover:shadow-md">
+          <div class="w-12 h-12 rounded-xl bg-blue-600 text-white flex items-center justify-center font-display font-extrabold text-lg mb-4 shadow-sm">
+            1
+          </div>
+          <h3 class="font-display font-bold text-lg text-slate-900 mb-2">
+            Landing Page Exclusiva de Alta Conversão
+          </h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Design sob medida com as cores e identidade da Loc Gazebo, 100% responsiva (perfeita no celular e computador).
+          </p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bg-[#F8FAFC] rounded-2xl p-6 border border-slate-200 hover:border-blue-400 transition-all hover:shadow-md">
+          <div class="w-12 h-12 rounded-xl bg-blue-600 text-white flex items-center justify-center font-display font-extrabold text-lg mb-4 shadow-sm">
+            2
+          </div>
+          <h3 class="font-display font-bold text-lg text-slate-900 mb-2">
+            Catálogo Interativo de Modelos
+          </h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Apresentação profissional dos gazebos <strong>3x3m</strong>, <strong>3x6m/Modular</strong> e pacotes com <strong>fechamento lateral e calhas</strong>, cada um com botão direto para o WhatsApp.
+          </p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="bg-[#F8FAFC] rounded-2xl p-6 border border-slate-200 hover:border-blue-400 transition-all hover:shadow-md">
+          <div class="w-12 h-12 rounded-xl bg-blue-600 text-white flex items-center justify-center font-display font-extrabold text-lg mb-4 shadow-sm">
+            3
+          </div>
+          <h3 class="font-display font-bold text-lg text-slate-900 mb-2">
+            Integração Estratégica com WhatsApp
+          </h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Botões de conversão distribuídos nas dobras certas + botão flutuante com mensagem personalizada para facilitar o fechamento.
+          </p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="bg-[#F8FAFC] rounded-2xl p-6 border border-slate-200 hover:border-blue-400 transition-all hover:shadow-md lg:col-span-1">
+          <div class="w-12 h-12 rounded-xl bg-blue-600 text-white flex items-center justify-center font-display font-extrabold text-lg mb-4 shadow-sm">
+            4
+          </div>
+          <h3 class="font-display font-bold text-lg text-slate-900 mb-2">
+            Bloco de Prova Social &amp; FAQ Inteligente
+          </h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Destaque para as <strong>43 avaliações 5.0 do Google</strong> e seção de perguntas frequentes para quebrar objeções antes do contato.
+          </p>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="bg-[#F8FAFC] rounded-2xl p-6 border border-slate-200 hover:border-blue-400 transition-all hover:shadow-md md:col-span-2 lg:col-span-2">
+          <div class="flex flex-col sm:flex-row sm:items-center gap-4">
+            <div class="w-12 h-12 rounded-xl bg-blue-600 text-white flex items-center justify-center font-display font-extrabold text-lg shrink-0 shadow-sm">
+              5
+            </div>
+            <div>
+              <h3 class="font-display font-bold text-lg text-slate-900 mb-1.5">
+                Otimização de Velocidade e SEO Local (Vale do Sinos)
+              </h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Carregamento ultrarrápido no 4G/5G e estrutura técnica preparada para buscas em <strong>São Leopoldo, Novo Hamburgo, Sapucaia do Sul, Esteio e Campo Bom</strong>.
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- DEMONSTRAÇÃO INTERATIVA: CATÁLOGO NO CELULAR + FAQ INTELIGENTE -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center bg-[#F8FAFC] rounded-3xl p-6 sm:p-10 border border-slate-200 reveal">
+        
+        <!-- Esquerda: Simulador Interativo do Catálogo da Loc Gazebo -->
+        <div class="lg:col-span-6">
+          <span class="text-xs font-bold uppercase tracking-wider text-blue-600">Prévia Interativa do Novo Site</span>
+          <h3 class="font-display font-extrabold text-xl sm:text-2xl text-slate-900 mt-1 mb-3">
+            Como seu cliente vai escolher o gazebo no celular:
+          </h3>
+          <p class="text-sm text-slate-600 mb-5">
+            Clique nas abas abaixo para testar como o catálogo filtra curiosos e envia o pedido pronto para o seu WhatsApp:
+          </p>
+
+          <!-- Abas de Modelos -->
+          <div class="flex flex-wrap gap-2 mb-4" id="catalog-tabs">
+            <button type="button" data-model="3x3"
+              class="catalog-tab active-tab bg-[#0F172A] text-white font-display font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl transition-all">
+              Gazebo 3x3m
+            </button>
+            <button type="button" data-model="3x6"
+              class="catalog-tab bg-white text-slate-700 border border-slate-200 hover:border-blue-400 font-display font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl transition-all">
+              Gazebo 3x6m / Modular
+            </button>
+            <button type="button" data-model="fechamento"
+              class="catalog-tab bg-white text-slate-700 border border-slate-200 hover:border-blue-400 font-display font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl transition-all">
+              Fechamento Lateral &amp; Calhas
+            </button>
+          </div>
+
+          <!-- Card Dinâmico do Modelo Selecionado -->
+          <div class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-sm">
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span id="model-badge" class="bg-blue-100 text-blue-700 text-xs font-bold px-3 py-1 rounded-full">Mais Pedido • Festas &amp; Churrascos</span>
+              <span class="text-xs font-semibold text-amber-500">★★★★★ 5.0</span>
+            </div>
+
+            <h4 id="model-title" class="font-display font-extrabold text-lg sm:text-xl text-slate-900 mb-2">
+              Gazebo Articulado 3x3m (9m² de Cobertura)
+            </h4>
+            <p id="model-desc" class="text-sm text-slate-600 leading-relaxed mb-4">
+              Ideal para aniversários, confraternizações residenciais, pontos de apoio e pequenos eventos. Montagem rápida, estrutura reforçada e proteção contra sol e chuva.
+            </p>
+
+            <div class="bg-slate-50 border border-slate-200/80 rounded-xl p-3.5 mb-4">
+              <p class="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-1">Mensagem automática que chega no seu WhatsApp:</p>
+              <p id="model-msg" class="text-xs font-medium text-slate-700 italic">
+                "Olá Loc Gazebo! Gostaria de verificar disponibilidade e orçamento para locação de Gazebo 3x3m."
+              </p>
+            </div>
+
+            <div class="flex items-center justify-between text-xs text-emerald-700 font-semibold">
+              <span>✓ Cliente já chega sabendo o modelo</span>
+              <span>✓ Zero perda de tempo</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Direita: Preview do FAQ Inteligente (Quebra de Objeções) -->
+        <div class="lg:col-span-6 space-y-4">
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">Exemplo de FAQ Inteligente</span>
+          <h3 class="font-display font-extrabold text-xl sm:text-2xl text-slate-900">
+            Dúvidas respondidas antes mesmo de te chamarem:
+          </h3>
+
+          <div class="space-y-3" id="faq-accordion">
+            <!-- FAQ 1 -->
+            <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden">
+              <button type="button" class="faq-btn w-full text-left px-5 py-4 flex items-center justify-between gap-3 font-display font-bold text-sm sm:text-base text-slate-900">
+                <span>Vocês entregam e montam em todo o Vale do Sinos?</span>
+                <span class="faq-icon text-blue-600 font-bold text-lg transition-transform">+</span>
+              </button>
+              <div class="faq-content hidden px-5 pb-4 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
+                Sim! Atendemos São Leopoldo, Novo Hamburgo, Sapucaia do Sul, Esteio, Campo Bom e cidades vizinhas com equipe própria para entrega, montagem e retirada.
+              </div>
+            </div>
+
+            <!-- FAQ 2 -->
+            <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden">
+              <button type="button" class="faq-btn w-full text-left px-5 py-4 flex items-center justify-between gap-3 font-display font-bold text-sm sm:text-base text-slate-900">
+                <span>É possível unir mais de um gazebo para áreas maiores?</span>
+                <span class="faq-icon text-blue-600 font-bold text-lg transition-transform">+</span>
+              </button>
+              <div class="faq-content hidden px-5 pb-4 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
+                Com certeza. Trabalhamos com módulos acopláveis (como 3x6m ou maiores) utilizando calhas de vedação entre as tendas para evitar goteiras em dias de chuva.
+              </div>
+            </div>
+
+            <!-- FAQ 3 -->
+            <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden">
+              <button type="button" class="faq-btn w-full text-left px-5 py-4 flex items-center justify-between gap-3 font-display font-bold text-sm sm:text-base text-slate-900">
+                <span>Vocês possuem fechamentos laterais contra vento e chuva?</span>
+                <span class="faq-icon text-blue-600 font-bold text-lg transition-transform">+</span>
+              </button>
+              <div class="faq-content hidden px-5 pb-4 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
+                Sim, oferecemos fechamentos laterais completos ou parciais sob medida para proteger seus convidados, equipamentos ou mercadorias.
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 5. PRAZO DE ENTREGA & GARANTIA DE AGILIDADE                           -->
+  <!-- ===================================================================== -->
+  <section class="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto reveal">
+    <div class="bg-gradient-to-br from-blue-600 to-[#0F172A] rounded-3xl p-8 sm:p-12 text-white shadow-xl relative overflow-hidden">
+      <div class="absolute right-0 top-0 w-72 h-72 bg-white/5 rounded-full -translate-y-1/2 translate-x-1/3 pointer-events-none"></div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-10">
+        <div class="lg:col-span-7 space-y-4">
+          <div class="inline-flex items-center gap-2 bg-white/15 border border-white/25 px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider text-amber-300">
+            <span>⚡ Agilidade &amp; Compromisso</span>
+          </div>
+          <h2 class="font-display font-extrabold text-2xl sm:text-3xl lg:text-4xl leading-tight">
+            Prazo de Entrega Garantido: Em até <span class="text-amber-400">10 dias corridos</span> após o alinhamento inicial.
+          </h2>
+          <p class="text-blue-100 text-base sm:text-lg leading-relaxed">
+            <strong>Processo sem dor de cabeça:</strong> Você não precisa entender de programação ou design. Nós cuidamos de toda a estruturação, textos persuasivos e configuração final.
+          </p>
+        </div>
+
+        <!-- Linha do tempo em 3 passos simples -->
+        <div class="lg:col-span-5 bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-6 space-y-4">
+          <div class="flex items-start gap-3.5">
+            <span class="w-8 h-8 rounded-full bg-amber-400 text-slate-900 font-display font-extrabold text-sm flex items-center justify-center shrink-0">1</span>
+            <div>
+              <p class="font-display font-bold text-sm text-white">Dia 1: Alinhamento Rápido (15 min)</p>
+              <p class="text-xs text-blue-100 mt-0.5">Você nos envia fotos dos seus gazebos, logo e informações básicas pelo WhatsApp.</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3.5">
+            <span class="w-8 h-8 rounded-full bg-blue-400 text-slate-900 font-display font-extrabold text-sm flex items-center justify-center shrink-0">2</span>
+            <div>
+              <p class="font-display font-bold text-sm text-white">Dias 2 a 8: Construção &amp; Copywriting</p>
+              <p class="text-xs text-blue-100 mt-0.5">Criamos o layout exclusivo, catálogo interativo, SEO local e botões de conversão.</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3.5">
+            <span class="w-8 h-8 rounded-full bg-emerald-400 text-slate-900 font-display font-extrabold text-sm flex items-center justify-center shrink-0">3</span>
+            <div>
+              <p class="font-display font-bold text-sm text-white">Até o Dia 10: Site no Ar Vendendo</p>
+              <p class="text-xs text-blue-100 mt-0.5">Revisão final com você e publicação oficial pronta para receber orçamentos.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 6. INVESTIMENTO & CONDIÇÃO ESPECIAL DE BLACK (RISCO ZERO)             -->
+  <!-- ===================================================================== -->
+  <section id="investimento" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto reveal">
+    <div class="text-center max-w-2xl mx-auto mb-10">
+      <span class="inline-block bg-amber-100 text-amber-800 font-bold text-xs uppercase tracking-wider px-4 py-1.5 rounded-full mb-3">
+        Oportunidade Única • Vagas Limitadas na Agenda
+      </span>
+      <h2 class="font-display font-extrabold text-2xl sm:text-3xl lg:text-4xl text-slate-900">
+        Investimento &amp; Condição Especial de Black
+      </h2>
+    </div>
+
+    <!-- CARD CENTRAL DE OFERTA IRRECUSÁVEL -->
+    <div class="relative bg-[#0F172A] text-white rounded-3xl border-2 border-amber-400 shadow-glow-amber p-6 sm:p-10 lg:p-12 overflow-hidden">
+      <div class="absolute inset-0 bg-grid-pattern opacity-40 pointer-events-none"></div>
+
+      <!-- Selo OFERTA BLACK -->
+      <div class="relative z-10 flex flex-wrap items-center justify-between gap-4 pb-6 mb-8 border-b border-slate-800">
+        <div class="inline-flex items-center gap-2 bg-amber-500 text-slate-950 font-display font-extrabold text-xs sm:text-sm uppercase tracking-wider px-4 py-2 rounded-xl shadow">
+          <span>🔥 OFERTA BLACK • 50% OFF IMEDIATO</span>
+        </div>
+        <span class="text-xs sm:text-sm text-slate-300 font-medium">
+          Projeto Completo: <strong class="text-white">Loc Gazebo Web</strong>
+        </span>
+      </div>
+
+      <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+        
+        <!-- Bloco Esquerdo: Ancoragem de Preço -->
+        <div class="lg:col-span-5 text-center lg:text-left space-y-3 bg-white/5 border border-white/10 rounded-2xl p-6">
+          <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">
+            Valor padrão desta estrutura completa:
+          </p>
+          <p class="text-xl sm:text-2xl font-display font-bold text-slate-400 line-through">
+            De R$ 990,00
+          </p>
+
+          <div class="pt-2">
+            <span class="inline-block bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 text-xs font-bold px-3 py-1 rounded-full mb-2">
+              Economia imediata de R$ 500,00 (50% OFF)
+            </span>
+            <p class="text-sm text-amber-300 font-semibold">Condição Especial Black por apenas:</p>
+            <div class="flex items-baseline justify-center lg:justify-start gap-1.5 mt-1">
+              <span class="text-xl font-bold text-emerald-400">R$</span>
+              <span class="font-display font-extrabold text-5xl sm:text-6xl text-white tracking-tight">490</span>
+              <span class="text-xl font-bold text-slate-300">,00</span>
+            </div>
+            <p class="text-xs text-slate-400 mt-2">Pagamento único • Sem mensalidades de agência</p>
+          </div>
+        </div>
+
+        <!-- Bloco Direito: Condições de Pagamento Risco Zero -->
+        <div class="lg:col-span-7 space-y-4">
+          <div class="flex items-center gap-2 text-emerald-400 font-display font-bold text-base sm:text-lg">
+            <svg class="w-6 h-6 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+            </svg>
+            <span>Condições de Pagamento Risco Zero:</span>
+          </div>
+
+          <!-- 1ª Parcela -->
+          <div class="bg-slate-900/90 border border-slate-700 rounded-2xl p-4 sm:p-5 flex items-start gap-3.5">
+            <span class="bg-blue-600 text-white font-display font-extrabold text-xs px-2.5 py-1 rounded-lg shrink-0 mt-0.5">1ª</span>
+            <div>
+              <h3 class="font-display font-bold text-white text-sm sm:text-base">
+                1ª Parcela (Entrada de 50% — <span class="text-emerald-400">R$ 245,00</span>)
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-300 mt-1 leading-relaxed">
+                No ato da aprovação, via <strong>Pix ou Cartão de Crédito à vista</strong> (para iniciar o desenvolvimento imediatamente).
+              </p>
+            </div>
+          </div>
+
+          <!-- 2ª Parcela -->
+          <div class="bg-slate-900/90 border border-emerald-500/40 rounded-2xl p-4 sm:p-5 flex items-start gap-3.5">
+            <span class="bg-emerald-500 text-slate-950 font-display font-extrabold text-xs px-2.5 py-1 rounded-lg shrink-0 mt-0.5">2ª</span>
+            <div>
+              <h3 class="font-display font-bold text-white text-sm sm:text-base">
+                2ª Parcela (Restante de 50% — <span class="text-emerald-400">R$ 245,00</span>)
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-300 mt-1 leading-relaxed">
+                <strong>Somente em até 30 dias após a entrega do site pronto!</strong>
+              </p>
+              <p class="text-xs text-amber-300 mt-1.5 font-medium">
+                💳 Facilidade no saldo restante: O valor final (R$ 245,00) pode ser pago via Pix à vista ou parcelado no Cartão de Crédito em até <strong>3x sem juros</strong>.
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Área de Ação Final (CTA Principal + Micro-copy de Segurança) -->
+      <div class="relative z-10 mt-10 pt-8 border-t border-slate-800 text-center space-y-4">
+        <button type="button" onclick="aprovarPropostaWhatsApp()"
+          class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-[#10B981] hover:bg-emerald-500 active:scale-[0.99] text-white font-display font-extrabold text-base sm:text-lg lg:text-xl px-8 sm:px-12 py-5 rounded-2xl shadow-glow-emerald transition-all cursor-pointer">
+          <!-- Ícone WhatsApp SVG -->
+          <svg class="w-6 h-6 sm:w-7 sm:h-7 shrink-0 fill-current" viewBox="0 0 24 24">
+            <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+          </svg>
+          <span>Aprovar Proposta Black (R$ 490) no WhatsApp</span>
+        </button>
+
+        <p class="text-xs sm:text-sm text-emerald-300 font-medium max-w-xl mx-auto flex items-center justify-center gap-2">
+          <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+          </svg>
+          <span>"Você só paga a segunda metade 30 dias depois de ver o seu site no ar e funcionando."</span>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 7. RODAPÉ DA PROPOSTA                                                 -->
+  <!-- ===================================================================== -->
+  <footer class="bg-[#0F172A] text-slate-400 border-t border-slate-800 py-8 px-4 text-center">
+    <div class="max-w-5xl mx-auto space-y-2">
+      <p class="font-display font-bold text-white text-sm sm:text-base">
+        Projeto Web Loc Gazebo • Entrega em até 10 dias • Condição Black válida enquanto houver vagas na agenda.
+      </p>
+      <p class="text-xs text-slate-500">
+        Proposta comercial confidencial elaborada exclusivamente para Loc Gazebo (São Leopoldo &amp; Vale do Sinos/RS).
+      </p>
+    </div>
+  </footer>
+
+  <!-- Botão Flutuante de Aprovação Rápida no WhatsApp -->
+  <button type="button" onclick="aprovarPropostaWhatsApp()" aria-label="Aprovar proposta no WhatsApp"
+    class="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2.5 bg-[#10B981] hover:bg-emerald-500 text-white font-display font-bold text-xs sm:text-sm px-4 py-3.5 rounded-full shadow-lg shadow-emerald-950/30 transition-transform hover:scale-105 cursor-pointer">
+    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+    </svg>
+    <span class="hidden sm:inline">Aprovar Oferta Black</span>
+  </button>
+
+  <!-- Modal / Toast de confirmação caso o navegador bloqueie pop-ups -->
+  <div id="fallback-toast" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/70 backdrop-blur-sm p-4">
+    <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-2xl border border-slate-200 text-center space-y-4">
+      <div class="w-12 h-12 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto font-bold text-xl">✓</div>
+      <h3 class="font-display font-bold text-lg text-slate-900">Redirecionando para o WhatsApp...</h3>
+      <p class="text-sm text-slate-600">
+        Caso a janela não abra automaticamente, copie a mensagem abaixo ou envie para o número <strong>(54) 99204-9275</strong>:
+      </p>
+      <div class="bg-slate-100 p-3 rounded-xl text-xs font-medium text-slate-800 select-all" id="copy-msg-box">
+        Olá! Quero aprovar a proposta comercial da Black (R$ 490) para o site da Loc Gazebo!
+      </div>
+      <div class="flex gap-2 justify-center pt-2">
+        <button type="button" onclick="copiarMensagem()" class="bg-blue-600 hover:bg-blue-700 text-white font-semibold text-xs px-4 py-2.5 rounded-xl">
+          Copiar Mensagem
+        </button>
+        <button type="button" onclick="fecharModal()" class="bg-slate-200 hover:bg-slate-300 text-slate-800 font-semibold text-xs px-4 py-2.5 rounded-xl">
+          Fechar
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- JAVASCRIPT DE INTERATIVIDADE                                          -->
+  <!-- ===================================================================== -->
+  <script>
+    // 1. Função de Redirecionamento Seguro para WhatsApp (Número: 54992049275)
+    function aprovarPropostaWhatsApp() {
+      const phone = '5554992049275';
+      const message = 'Olá! Quero aprovar a proposta comercial da Black (R$ 490) para o site da Loc Gazebo!';
+      const encodedMsg = encodeURIComponent(message);
+      const url = 'https://api.whatsapp.com/send?phone=' + phone + '&text=' + encodedMsg;
+
+      const win = window.open(url, '_blank', 'noopener,noreferrer');
+      if (!win) {
+        const modal = document.getElementById('fallback-toast');
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+      }
+    }
+
+    function copiarMensagem() {
+      const text = 'Olá! Quero aprovar a proposta comercial da Black (R$ 490) para o site da Loc Gazebo!';
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      document.body.appendChild(textarea);
+      textarea.select();
+      document.execCommand('copy');
+      document.body.removeChild(textarea);
+      fecharModal();
+    }
+
+    function fecharModal() {
+      const modal = document.getElementById('fallback-toast');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    // 2. Contador Regressivo Dinâmico da Oferta Black
+    (function startCountdown() {
+      let totalSeconds = 14 * 3600 + 59 * 60 + 42;
+      const timerEl = document.getElementById('countdown-timer');
+      if (!timerEl) return;
+
+      setInterval(() => {
+        if (totalSeconds <= 0) totalSeconds = 14 * 3600;
+        totalSeconds--;
+        const h = String(Math.floor(totalSeconds / 3600)).padStart(2, '0');
+        const m = String(Math.floor((totalSeconds % 3600) / 60)).padStart(2, '0');
+        const s = String(totalSeconds % 60).padStart(2, '0');
+        timerEl.textContent = `${h}:${m}:${s}`;
+      }, 1000);
+    })();
+
+    // 3. Calculadora Interativa de ROI
+    const sliderLocacoes = document.getElementById('slider-locacoes');
+    const sliderTicket = document.getElementById('slider-ticket');
+    const valLocacoes = document.getElementById('val-locacoes');
+    const valTicket = document.getElementById('val-ticket');
+    const roiMensal = document.getElementById('roi-mensal');
+    const roiAnual = document.getElementById('roi-anual');
+
+    function updateROI() {
+      const locacoes = parseInt(sliderLocacoes.value, 10);
+      const ticket = parseInt(sliderTicket.value, 10);
+      const mensal = locacoes * ticket;
+      const anual = mensal * 12;
+
+      valLocacoes.textContent = `${locacoes} ${locacoes === 1 ? 'evento/mês' : 'eventos/mês'}`;
+      valTicket.textContent = `R$ ${ticket.toLocaleString('pt-BR')}`;
+      roiMensal.textContent = `R$ ${mensal.toLocaleString('pt-BR')}`;
+      roiAnual.textContent = `R$ ${anual.toLocaleString('pt-BR')} / ano`;
+    }
+
+    sliderLocacoes.addEventListener('input', updateROI);
+    sliderTicket.addEventListener('input', updateROI);
+
+    // 4. Abas Interativas do Catálogo Preview
+    const modelsData = {
+      '3x3': {
+        badge: 'Mais Pedido • Festas & Churrascos',
+        title: 'Gazebo Articulado 3x3m (9m² de Cobertura)',
+        desc: 'Ideal para aniversários, confraternizações residenciais, pontos de apoio e pequenos eventos. Montagem rápida, estrutura reforçada e proteção contra sol e chuva.',
+        msg: '"Olá Loc Gazebo! Gostaria de verificar disponibilidade e orçamento para locação de Gazebo 3x3m."'
+      },
+      '3x6': {
+        badge: 'Eventos Médios & Corporativos',
+        title: 'Gazebo 3x6m ou Módulos Acoplados (18m²+)',
+        desc: 'Perfeito para casamentos ao ar livre, feiras comerciais, eventos empresariais e recepções maiores em São Leopoldo e Vale do Sinos.',
+        msg: '"Olá Loc Gazebo! Preciso de orçamento para Gazebo 3x6m / estrutura modular para meu evento."'
+      },
+      'fechamento': {
+        badge: 'Proteção Total Contra Vento e Chuva',
+        title: 'Pacote Completo: Fechamento Lateral & Calhas',
+        desc: 'Adicione paredes laterais (fechadas ou com janela) e calhas de escoamento entre tendas para garantir conforto climático absoluto aos seus convidados.',
+        msg: '"Olá Loc Gazebo! Gostaria de orçar a locação de gazebo com fechamento lateral e calhas."'
+      }
+    };
+
+    const tabs = document.querySelectorAll('.catalog-tab');
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        tabs.forEach(t => {
+          t.classList.remove('bg-[#0F172A]', 'text-white');
+          t.classList.add('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+        });
+        tab.classList.remove('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+        tab.classList.add('bg-[#0F172A]', 'text-white');
+
+        const key = tab.getAttribute('data-model');
+        const info = modelsData[key];
+        document.getElementById('model-badge').textContent = info.badge;
+        document.getElementById('model-title').textContent = info.title;
+        document.getElementById('model-desc').textContent = info.desc;
+        document.getElementById('model-msg').textContent = info.msg;
+      });
+    });
+
+    // 5. Acordeão Interativo do FAQ
+    const faqButtons = document.querySelectorAll('.faq-btn');
+    faqButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const content = btn.nextElementSibling;
+        const icon = btn.querySelector('.faq-icon');
+        const isOpen = !content.classList.contains('hidden');
+
+        document.querySelectorAll('.faq-content').forEach(c => c.classList.add('hidden'));
+        document.querySelectorAll('.faq-icon').forEach(i => i.textContent = '+');
+
+        if (!isOpen) {
+          content.classList.remove('hidden');
+          icon.textContent = '−';
+        }
+      });
+    });
+
+    // 6. Animação suave de entrada ao rolar a página
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('active');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
